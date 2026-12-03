@@ -5,23 +5,23 @@ class Hype < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/ackertyson/hype/releases/download/v0.1.3/hype-0.1.3-aarch64-apple-darwin.tar.gz"
-      sha256 "2a9328bc35477e9dc63e736ef1283658c146c3c790817d21a9f72afea362766b"
+      url "https://github.com/ackertyson/hype/releases/download/v0.2.0/hype-0.2.0-aarch64-apple-darwin.tar.gz"
+      sha256 "bcb29824109b0679f76d8f102a4d3d6cb24a81f7af2c635a058b85b5da42f9bf"
     end
     on_intel do
-      url "https://github.com/ackertyson/hype/releases/download/v0.1.3/hype-0.1.3-x86_64-apple-darwin.tar.gz"
-      sha256 "f3681f6b76791bee1dd35879d04549f56ddbd54f8b7901a84c69fec05828dd3b"
+      url "https://github.com/ackertyson/hype/releases/download/v0.2.0/hype-0.2.0-x86_64-apple-darwin.tar.gz"
+      sha256 "5e70ccdc0f2b75ecf49c29cf3c44617d959609053b04a40fdc26c485e14a4d6b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ackertyson/hype/releases/download/v0.1.3/hype-0.1.3-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "07d047609819d9b802d6d1390e8235d067621356b0422200fb739c6948885267"
+      url "https://github.com/ackertyson/hype/releases/download/v0.2.0/hype-0.2.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "1f03c05093cadc01d1296f35e5a82a5c74545295fb72fa5d28f6b26286490b75"
     end
     on_intel do
-      url "https://github.com/ackertyson/hype/releases/download/v0.1.3/hype-0.1.3-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "7e3176a9ddec2fc721a16c410c382eb86b4fd43775cf907467650458bd1d7544"
+      url "https://github.com/ackertyson/hype/releases/download/v0.2.0/hype-0.2.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "cebb886cdbe91b237f48fb68df542a8804fbcc8166c31ceaa26cbd5c2a99a8d8"
     end
   end
 
