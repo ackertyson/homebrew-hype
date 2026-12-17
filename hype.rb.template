@@ -35,7 +35,7 @@ class Hype < Formula
     %w[test.png test.jpg].each do |image|
       output = shell_output("#{bin}/hype #{test_fixtures(image)} -w 8 -H 4 -c true")
       assert_equal 4, output.lines.count
-      assert_match "\e[48;2;", output
+      assert_match "\e[38;2;", output
     end
   end
 end
